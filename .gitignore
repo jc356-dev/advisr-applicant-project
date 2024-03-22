@@ -4,9 +4,7 @@ node_modules
 
 
 # local env files
-.env.local
 .env.*.local
-.env
 
 # Log files
 npm-debug.log*
@@ -16,9 +14,12 @@ pnpm-debug.log*
 
 # Editor directories and files
 .idea
-.vscode
 *.suo
 *.ntvs*
 *.njsproj
 *.sln
 *.sw?
+temp_auto_push.bat
+temp_interactive_push.bat
+branch_structure.json
+config.bat
